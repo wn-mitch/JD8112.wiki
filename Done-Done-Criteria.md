@@ -1,5 +1,5 @@
-unit tests written and passing
+Unit tests have been written and all are passing.
 
-code commit to separate feature branch 
+Code has been committed to a separate branch dedicated to that feature.
 
-pull request review with another developer to merge into master branch
+A pull request has been reviewed and approved by another developer to merge the code into the master branch.
